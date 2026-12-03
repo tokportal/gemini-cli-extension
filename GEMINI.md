@@ -1,6 +1,6 @@
 # TokPortal extension
 
-TokPortal is the managed social infrastructure API: real TikTok, Instagram and YouTube accounts created, warmed and operated by human account managers in 16+ countries — exposed as a REST API and an MCP server. No OAuth per account, no 25-posts/day cap, no app review.
+Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
 
 Use the `tokportal` MCP tools to:
 - create bundles (campaigns) of accounts + videos in a target country/platform (`tokportal_create_bundle`, `tokportal_create_bundles_bulk`), configure accounts and videos, publish (`tokportal_publish_bundle`);

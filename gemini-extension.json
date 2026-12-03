@@ -1,7 +1,7 @@
 {
   "name": "tokportal",
   "version": "1.0.0",
-  "description": "TokPortal — managed TikTok/Instagram/YouTube accounts + video posting at scale, operated by human account managers. 91 MCP tools.",
+  "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
   "contextFileName": "GEMINI.md",
   "settings": [
     {
